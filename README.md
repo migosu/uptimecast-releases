@@ -8,7 +8,7 @@ Website: **[uptimecast.com](https://uptimecast.com)** (available in 10 languages
 
 ## Download
 
-**Latest version: 0.12.3** — [uptimecast-0.12.3-linux.tar.gz](https://github.com/migosu/uptimecast-releases/raw/main/downloads/uptimecast-0.12.3-linux.tar.gz) ([sha256](downloads/uptimecast-0.12.3-linux.tar.gz.sha256)) · [release notes](https://github.com/migosu/uptimecast-releases/releases/tag/v0.12.3)
+**Latest version: 0.12.4** — [uptimecast-0.12.4-linux.tar.gz](https://github.com/migosu/uptimecast-releases/raw/main/downloads/uptimecast-0.12.4-linux.tar.gz) ([sha256](downloads/uptimecast-0.12.4-linux.tar.gz.sha256)) · [release notes](https://github.com/migosu/uptimecast-releases/releases/tag/v0.12.4)
 
 The same package is also at [uptimecast.com](https://uptimecast.com/download/uptimecast-linux.tar.gz).
 
@@ -17,9 +17,9 @@ The same package is also at [uptimecast.com](https://uptimecast.com/download/upt
 Ubuntu 22.04, 24.04 or 26.04, or Debian 11 to 13 (amd64 or arm64).
 
 ```bash
-curl -LO https://github.com/migosu/uptimecast-releases/raw/main/downloads/uptimecast-0.12.3-linux.tar.gz
-tar xzf uptimecast-0.12.3-linux.tar.gz
-cd uptimecast-0.12.3
+curl -LO https://github.com/migosu/uptimecast-releases/raw/main/downloads/uptimecast-0.12.4-linux.tar.gz
+tar xzf uptimecast-0.12.4-linux.tar.gz
+cd uptimecast-0.12.4
 sudo ./install.sh
 ```
 
